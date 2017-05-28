@@ -1,4 +1,4 @@
-![logo](https://github.com/phillip-kruger/apiee/blob/master/src/main/webapp/api/logo.png?raw=true) 
+![logo](https://github.com/phillip-kruger/apiee/blob/master/src/main/webapp/logo.png?raw=true) 
 # Apiee
 
 ***
