@@ -76,22 +76,24 @@ The HTML template that creates the Swagger UI has some variables that you can de
 >     yamlButtonCaption=download yaml
 >     swaggerUiTheme=monokai 
 
-![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot2.png)
-(above: some variables and theme changed)
-
 ### Theme (apiee.css)
 Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see above). You can also include your own CSS called `apiee.css` to style the UI.
 
-![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot3.png)
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot2.png)
+(above: some variables and theme changed)
 
 ### Logo (apiee.png)
 To replace the default monkey face logo, include the apiee.png file
 
-![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot4.png)
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot3.png)
+(above: logo changed)
 
 ### Template (apiee.html)
 (Advanced) Lastly, if you want even more customization, you can provide you own HTML template to override the default default.
 This allows you to really change the Look and Feel of you Swagger UI
+
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot4.png)
+(above: custome html template)
 
 ## Application Servers
 Apiee has been tested using the following Java EE 7 application servers:
@@ -99,3 +101,6 @@ Apiee has been tested using the following Java EE 7 application servers:
 * [Wildfly 10.0.1](http://wildfly.org/)
 * [Payara 172](http://www.payara.fish/)
 * [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
+
+## Runtime options.
+TODO: Add the HTTP Headers
