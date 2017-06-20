@@ -51,6 +51,7 @@ In you JAX-RS class:
 
 If you have set up your JAX-RS to `autoscan`, everything should just work. 
 However, if you manually define the JAX-RS classes, you need to add the ApieeService.class:
+
 Example (In the class that extends `javax.ws.rs.core.Application`):
     
     @Override
