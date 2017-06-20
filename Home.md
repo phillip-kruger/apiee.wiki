@@ -55,6 +55,21 @@ You can then go to the apiee swagger-ui :
 ## Security
 Apiee does not have it's own security. You should secure the the `/your-jaxrs-application-path/apiee/` context within your own security model.
 
+## Whitelabel
+Apiee comes out of the box with it's own themes swagger ui. However, you might not want a monkey's face on you 
+API documentation, so Apiee makes it easy to whitelabel the UI.
+
+### Theme
+Apiee includes [swagger-ui-themes] (http://meostrander.com/swagger-ui-themes/) and use the 'muted' theme as default. You can override the theme by setting the 'swaggerUiTheme' in the apiee.properties (see below). You can also include your own CSS called 'apiee.css' to style the UI.
+
+### Variables
+The HTML template has some variables that you can define in a properties
+    copyrighBy=John Smith
+    title=Company X
+    jsonButtonCaption=download json
+    yamlButtonCaption=download yaml
+    swaggerUiTheme=monokai 
+
 ## Application Servers
 Apiee has been tested using the following Java EE 7 application servers:
 
