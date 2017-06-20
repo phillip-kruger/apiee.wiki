@@ -1,3 +1,41 @@
-![logo](https://raw.githubusercontent.com/phillip-kruger/apiee/master/apiee-core/src/main/webapp/apiee/logo.png) 
 # Apiee
-Swagger documentation in Java EE . apiee@phillip-kruger.com
+
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/apiee-core/src/main/webapp/apiee/logo.png) 
+
+> Swagger documentation in Java EE
+> apiee@phillip-kruger.com
+***
+
+## Quick Start
+Apiee creates swagger documentation from your JAX-RS and Swagger annotations in Runtime. It also give you a custom Swagger UI screen.
+ 
+The apiee-core library is published to [maven central](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22apiee-core%22) and artefacts is available in [Nexus OSS](https://oss.sonatype.org/#nexus-search;quick~apiee-core)
+
+In your pom.xml:
+ 
+     <!-- Apiee -->
+     <dependency>
+            <groupId>com.github.phillip-kruger</groupId>
+            <artifactId>apiee-core</artifactId>
+            <version>1.0.0</version>
+     </dependency>
+
+In you JAX-RS class:
+
+
+You can then go to the apiee swagger-ui :
+> http://localhost:8080/your-application-context/your-jaxrs-application-path/apiee/
+
+## Security
+Apiee does not have it's own security. You should secure the the `/your-jaxrs-application-path/apiee/` context within your own security model.
+
+## Application Servers
+Apiee has been tested using the following Java EE 7 application servers:
+
+* [Wildfly 10.0.1](http://wildfly.org/)
+* [Payara 172](http://www.payara.fish/)
+* [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
+
+## Screenshots
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot1.png)
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot2.png)
