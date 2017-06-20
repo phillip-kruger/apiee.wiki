@@ -22,6 +22,32 @@ In your pom.xml:
 
 In you JAX-RS class:
 
+    @Path("/example")
+    @Produces({MediaType.APPLICATION_JSON}) 
+    @Consumes({MediaType.APPLICATION_JSON})
+    @SwaggerDefinition (info = @Info (
+                            title = "Example Service",
+                            description = "A simple example of apiee",
+                            version = "1.0.0",
+                            contact = @Contact (
+                                name = "Phillip Kruger", 
+                                email = "apiee@phillip-kruger.com", 
+                                url = "http://phillip-kruger.com"
+                            )
+                        )
+                    )
+    @Api(value = "Example service")
+    @Log
+    public class ExampleService {
+        
+        @GET
+        @ApiOperation(value = "Retrieve some example content", notes = "This will return some json to the client",response = JsonObject.class)
+        public Response getExample(){
+            JsonObject jsonObject = Json.createObjectBuilder().add("name", "apiee example").add("url", "https://github.com/phillip-kruger/apiee-example").build();
+            log.log(Level.INFO, "GET: {0}", jsonObject);
+            return Response.ok(jsonObject).build();
+        }
+    }
 
 You can then go to the apiee swagger-ui :
 > http://localhost:8080/your-application-context/your-jaxrs-application-path/apiee/
