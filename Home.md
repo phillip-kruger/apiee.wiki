@@ -53,13 +53,13 @@ If you have set up your JAX-RS to `autoscan`, everything should just work.
 However, if you manually define the JAX-RS classes, you need to add the ApieeService.class:
 Example (In the class that extends `javax.ws.rs.core.Application`):
     
-`    @Override
-    public Set<Class<?>> getClasses() {
-        Set<Class<?>> classes = new HashSet<>();
-        classes.add(....);
-        classes.add(com.github.phillipkruger.apiee.ApieeService.class);
-        return classes;
-    }`
+>    @Override
+>    public Set<Class<?>> getClasses() {
+>       Set<Class<?>> classes = new HashSet<>();
+>       classes.add(....);
+>       classes.add(com.github.phillipkruger.apiee.ApieeService.class);
+>       return classes;
+>    }
 
 You can then go to the apiee swagger-ui :
 > http://localhost:8080/your-application-context/your-jaxrs-application-path/apiee/
