@@ -39,3 +39,5 @@ Apiee has been tested using the following Java EE 7 application servers:
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot1.png)
 ![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot2.png)
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot3.png)
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot4.png)
