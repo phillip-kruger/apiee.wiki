@@ -65,16 +65,23 @@ In your web app `/src/main/resources` you can include the following files:
 * apiee.css
 * apiee.html
 
-### Theme
-Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see below). You can also include your own CSS called `apiee.css` to style the UI.
-
-### Variables
-The HTML template has some variables that you can define in a properties
+### Variables (apiee.properties)
+The HTML template that creates the Swagger UI has some variables that you can define in a properties
     copyrighBy=John Smith
     title=Company X
     jsonButtonCaption=download json
     yamlButtonCaption=download yaml
     swaggerUiTheme=monokai 
+
+### Theme (apiee.css)
+Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see above). You can also include your own CSS called `apiee.css` to style the UI.
+
+### Logo (apiee.png)
+To replace the default monkey face logo, include the apiee.png file
+
+### Template (apiee.html)
+(Advanced) Lastly, if you want even more customization, you can provide you own HTML template to override the default default.
+This allows you to really change the Look and Feel of you Swagger UI
 
 ## Application Servers
 Apiee has been tested using the following Java EE 7 application servers:
