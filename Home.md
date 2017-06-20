@@ -70,11 +70,11 @@ In your web app `/src/main/resources` you can include the following files:
 
 ### Variables (apiee.properties)
 The HTML template that creates the Swagger UI has some variables that you can define in a properties
-    copyrighBy=John Smith
-    title=Company X
-    jsonButtonCaption=download json
-    yamlButtonCaption=download yaml
-    swaggerUiTheme=monokai 
+>     copyrighBy=John Smith
+>     title=Company X
+>     jsonButtonCaption=download json
+>     yamlButtonCaption=download yaml
+>     swaggerUiTheme=monokai 
 
 ![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot2.png)
 (above: some variables changed)
