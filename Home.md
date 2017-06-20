@@ -1,5 +1,3 @@
-![logo](https://github.com/phillip-kruger/apiee/blob/master/src/main/webapp/logo.png?raw=true) 
+![logo](https://raw.githubusercontent.com/phillip-kruger/apiee/master/apiee-core/src/main/webapp/apiee/logo.png) 
 # Apiee
-
-***
-Apiee is a small library that help enabling OpenAPI (swagger) documentation on JAX-RS based applications. 
+A library to generate openAPI (swagger) documentation in Java EE projects
