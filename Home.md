@@ -77,7 +77,7 @@ The HTML template that creates the Swagger UI has some variables that you can de
 >     swaggerUiTheme=monokai 
 
 ![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot2.png)
-(above: some variables changed)
+(above: some variables and theme changed)
 
 ### Theme (apiee.css)
 Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see above). You can also include your own CSS called `apiee.css` to style the UI.
