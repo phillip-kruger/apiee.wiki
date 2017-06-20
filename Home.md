@@ -110,5 +110,7 @@ Apiee has been tested using the following Java EE 7 application servers:
 * [Payara 172](http://www.payara.fish/)
 * [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
 
-## Runtime options.
-TODO: Add the HTTP Headers
+## HTTP Headers
+* x-request-uri
+* x-forwarded-port
+* x-forwarded-proto
