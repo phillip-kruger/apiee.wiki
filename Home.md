@@ -49,7 +49,7 @@ In you JAX-RS class:
         }
     }
 
-You can also set the @SwaggerDefinition part in apiee.properties (more about that later)
+You can also set the `@SwaggerDefinition` part in `apiee.properties` (more about that later)
 
 If you have set up your JAX-RS to `autoscan`, everything should just work. 
 However, if you manually define the JAX-RS classes, you need to add the ApieeService.class:
