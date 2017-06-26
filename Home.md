@@ -91,7 +91,7 @@ The HTML template that creates the Swagger UI has some variables that you can de
 >     yamlButtonCaption=download yaml
 >     swaggerUiTheme=monokai 
 
-You can also define the @SwaggerDe in he apiee.properties with the following properties:
+You can also define the `@SwaggerDefinition` in the `apiee.properties` with the following properties:
 >     infoTitle=Company X Services
 >     infoDescription=REST API of Company X
 >     infoVersion=1.0.1
