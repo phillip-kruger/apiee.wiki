@@ -135,7 +135,9 @@ Apiee has been tested using the following Java EE 7 application servers:
 * [Payara 172](http://www.payara.fish/)
 * [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
 
-## HTTP Headers
-* x-request-uri
-* x-forwarded-port
-* x-forwarded-proto
+## Via a Proxy
+You can set some headers to create the correct URL in swagger documents and to make the the UI works. This is handy if the request is going through a proxy.
+
+* x-request-uri (if this is set, the `path` part of the URL will be set to this)
+* x-forwarded-port (if this is set, the `port` part of the URL will be set to this)
+* x-forwarded-proto (if this is set, the `scheme` or `protocol` part of the URL will be set to this)
