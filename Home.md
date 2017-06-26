@@ -49,6 +49,8 @@ In you JAX-RS class:
         }
     }
 
+You can also set the @SwaggerDefinition part in apiee.properties (more about that later)
+
 If you have set up your JAX-RS to `autoscan`, everything should just work. 
 However, if you manually define the JAX-RS classes, you need to add the ApieeService.class:
 
@@ -88,6 +90,16 @@ The HTML template that creates the Swagger UI has some variables that you can de
 >     jsonButtonCaption=download json
 >     yamlButtonCaption=download yaml
 >     swaggerUiTheme=monokai 
+
+You can also define the @SwaggerDe in he apiee.properties with the following properties:
+>     infoTitle=Company X Services
+>     infoDescription=REST API of Company X
+>     infoVersion=1.0.1
+>     infoContactName=Phillip Kruger
+>     infoContactEmail=apiee@phillip-kruger.com
+>     infoContactUrl=http://phillip-kruger.com
+>     infoLicenseName=Apache License, Version 2.0
+>     infoLicenseUrl=http://www.apache.org/licenses/LICENSE-2.0
 
 ### Theme (apiee.css)
 Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see above). You can also include your own CSS called `apiee.css` to style the UI.
