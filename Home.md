@@ -1,9 +1,5 @@
 # Apiee
 
-> Swagger documentation in Java EE
-> apiee@phillip-kruger.com
-***
-
 ## Quick Start
 Apiee creates swagger documentation from your JAX-RS and Swagger annotations in Runtime. It also give you a custom Swagger UI screen.
  
