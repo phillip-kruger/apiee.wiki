@@ -134,6 +134,7 @@ You can set some headers to create the correct URL in swagger documents and to m
 
 * x-request-uri (if this is set, the `path` part of the URL will be set to this)
 * x-forwarded-port (if this is set, the `port` part of the URL will be set to this)
+* x-forwarded-host (if this is set, the `host` part of the URL will be set to this)
 * x-forwarded-proto (if this is set, the `scheme` or `protocol` part of the URL will be set to this)
 
 ## Blog entry
