@@ -94,6 +94,9 @@ You can also define the `@SwaggerDefinition` in the `apiee.properties` with the 
 >     infoContactUrl=http://phillip-kruger.com
 >     infoLicenseName=Apache License, Version 2.0
 >     infoLicenseUrl=http://www.apache.org/licenses/LICENSE-2.0
+>     infoTermsOfService=Some terms here
+>     consumes=application/json,application/xml
+>     produces=application/json
 
 ### Theme (apiee.css)
 Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see above). You can also include your own CSS called `apiee.css` to style the UI.
