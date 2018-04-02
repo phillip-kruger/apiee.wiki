@@ -97,6 +97,10 @@ You can also define the `@SwaggerDefinition` in the `apiee.properties` with the 
 >     infoTermsOfService=Some terms here
 >     consumes=application/json,application/xml
 >     produces=application/json
+>     basePath=/api
+>     schemes=HTTP,HTTPS # valid values: HTTP,HTTPS,WS,WSS
+>     host=myhost.com # if ommited, will figure this out based on headers and server
+>     tags=example,foo,bar
 
 ### Theme (apiee.css)
 Apiee includes [swagger-ui-themes](http://meostrander.com/swagger-ui-themes/) and use the `muted` theme as default. You can override the theme by setting the `swaggerUiTheme` in the `apiee.properties` (see above). You can also include your own CSS called `apiee.css` to style the UI.
