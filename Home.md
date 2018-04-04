@@ -85,6 +85,26 @@ The HTML template that creates the Swagger UI has some variables that you can de
 >     yamlButtonCaption=download yaml
 >     swaggerUiTheme=monokai 
 
+There are also some [Swagger UI parameters](https://github.com/swagger-api/swagger-ui/tree/v2.2.10#parameters) (with default values) that you can include changing (below contains the default values):
+
+>     supportedSubmitMethods=['get', 'post', 'put', 'delete']
+>     docExpansion=none
+>     jsonEditor=true
+>     defaultModelRendering=scheme
+>     showRequestHeaders=true
+>     showOperationIds=false
+>     validatorUrl=null
+
+And some OAuth parameters (below contains the default values):
+
+>     oauthClientId=your-client-id
+>     oauthClientSecret=your-client-secret-if-required
+>     oauthRealm=your-realms
+>     oauthAppName=your-app-name
+>     oauthScopeSeparator=
+
+If you want more customization, you can include your own template (apiee.html), see Template section below.  
+
 You can also define the `@SwaggerDefinition` in the `apiee.properties` with the following properties (so then you can omit it from the source code annotation). NOTE: all properties are optional.
 
 >     infoTitle=Company X Services
