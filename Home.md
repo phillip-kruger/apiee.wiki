@@ -11,7 +11,7 @@ In your pom.xml:
      <dependency>
             <groupId>com.github.phillip-kruger</groupId>
             <artifactId>apiee-core</artifactId>
-            <version>1.0.5</version>
+            <version>1.0.6</version>
      </dependency>
 
 In you JAX-RS class:
