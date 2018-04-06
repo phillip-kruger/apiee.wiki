@@ -60,19 +60,31 @@ You can add security using the normal Swagger annotation, or some properties in 
 
 ### Basic Auth example:
 
-#### As annotations:
+#### As annotation:
 
     @SwaggerDefinition (securityDefinition = 
         @SecurityDefinition(basicAuthDefinitions = @BasicAuthDefinition(key = "basic",description = "foo"))
+    )
 
 #### Or in apiee.properties:
 
     securityBasicAuthKey=basic
-    securityBasicAuthDesc=foo
-
+    securityBasicAuthDesc=foo # Optional
 
 ### API Key example
-TODO
+
+#### As annotation:
+
+    @SwaggerDefinition (securityDefinition = 
+        @SecurityDefinition(apiKeyAuthDefinitions = @ApiKeyAuthDefinition(key = "api" , name="Authorization", in = ApiKeyAuthDefinition.ApiKeyLocation.HEADER))
+    )
+
+#### Or in apiee.properties:
+    
+    securityApiKeyKey=Bearer
+    securityApiKeyIn=HEADER # Optional. Default is HEADER. (HEADER/QUERY)
+    securityApiKeyDesc=foo # Optional
+    securityApiKeyName=Authorization # Optional. Authorization
 
 ### OAuth 2 example
 TODO
