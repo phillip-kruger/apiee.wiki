@@ -108,6 +108,9 @@ You can add security using the normal Swagger annotation, or some properties in 
     securityOAuth2Scopes=scopename:the scope,anotherName:the other scope # Comma-seperated with name:description
     securityOAuth2Desc=bla bla bla
 
+![](https://raw.githubusercontent.com/phillip-kruger/apiee/master/Screenshot5.png)
+(above: an API key example)
+
 ## Whitelabel
 Apiee comes out of the box with it's own themed swagger ui. However, you might not want a monkey's face on you 
 API documentation, so Apiee makes it easy to whitelabel the UI.
