@@ -62,7 +62,18 @@ You can then go to the apiee swagger-ui :
 > http://localhost:8080/your-application-context/your-jaxrs-application-path/apiee/
 
 ## Security
-Apiee does not have it's own security. You should secure the the `/your-jaxrs-application-path/apiee/` context within your own security model.
+You can add security using the normal Swagger annotation, or some properties in apiee.properties or a combination of both.
+
+### Basic Auth example:
+TODO
+
+### API Key example
+TODO
+
+### OAuth 2 example
+TODO
+
+
 
 ## Whitelabel
 Apiee comes out of the box with it's own themed swagger ui. However, you might not want a monkey's face on you 
