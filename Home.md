@@ -87,9 +87,26 @@ You can add security using the normal Swagger annotation, or some properties in 
     securityApiKeyName=Authorization # Optional. Authorization
 
 ### OAuth 2 example
-TODO
 
+#### As annotation:
 
+    @SwaggerDefinition (securityDefinition = 
+        @SecurityDefinition(oAuth2Definitions = @OAuth2Definition(key="oauth2",
+                                    authorizationUrl = "/auth",
+                                    description = "Bla bla bla",
+                                    flow = OAuth2Definition.Flow.PASSWORD,
+                                    scopes = @Scope(name = "scopename",description = "the scope"),
+                                    tokenUrl = "/auth/token"))
+    )
+
+#### Or in apiee.properties:
+
+    securityOAuth2Key=oauth2
+    securityOAuth2AuthUrl=/auth
+    securityOAuth2TokenUrl=/auth/token
+    securityOAuth2Flow=PASSWORD # One of ACCESS_CODE,APPLICATION,IMPLICIT,PASSWORD
+    securityOAuth2Scopes=scopename:the scope,anotherName:the other scope # Comma-seperated with name:description
+    securityOAuth2Desc=bla bla bla
 
 ## Whitelabel
 Apiee comes out of the box with it's own themed swagger ui. However, you might not want a monkey's face on you 
