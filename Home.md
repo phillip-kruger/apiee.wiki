@@ -11,10 +11,27 @@ In your pom.xml:
      <dependency>
             <groupId>com.github.phillip-kruger</groupId>
             <artifactId>apiee-core</artifactId>
-            <version>1.0.6</version>
+            <version>1.0.7</version>
      </dependency>
 
 In you JAX-RS class:
+@ApplicationPath("/api")
+//You can define the definition here or in apiee.properties.
+@SwaggerDefinition (info = @Info (
+                        title = "Example Service",
+                        description = "A simple example of apiee",
+                        version = "1.0.0",
+                        contact = @Contact (
+                            name = "Phillip Kruger", 
+                            email = "apiee@phillip-kruger.com", 
+                            url = "http://phillip-kruger.com"
+                        )
+                    )
+                )
+public class ApplicationConfig extends Application {
+
+}
+
 
     @Path("/example")
     @Produces({MediaType.APPLICATION_JSON}) 
