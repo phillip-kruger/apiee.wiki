@@ -14,10 +14,10 @@ In your pom.xml:
             <version>1.0.7</version>
      </dependency>
 
-In you JAX-RS class:
-@ApplicationPath("/api")
-//You can define the definition here or in apiee.properties.
-@SwaggerDefinition (info = @Info (
+In you JAX-RS Application class:
+
+    @ApplicationPath("/api")
+    @SwaggerDefinition (info = @Info (
                         title = "Example Service",
                         description = "A simple example of apiee",
                         version = "1.0.0",
@@ -28,25 +28,17 @@ In you JAX-RS class:
                         )
                     )
                 )
-public class ApplicationConfig extends Application {
+    public class ApplicationConfig extends Application {
 
-}
+    }
 
+You can also set the `@SwaggerDefinition` part in `apiee.properties` (more about that later)
+
+In your JAX-RS Endpoint class:
 
     @Path("/example")
     @Produces({MediaType.APPLICATION_JSON}) 
     @Consumes({MediaType.APPLICATION_JSON})
-    @SwaggerDefinition (info = @Info (
-                            title = "Example Service",
-                            description = "A simple example of apiee",
-                            version = "1.0.0",
-                            contact = @Contact (
-                                name = "Phillip Kruger", 
-                                email = "apiee@phillip-kruger.com", 
-                                url = "http://phillip-kruger.com"
-                            )
-                        )
-                    )
     @Api(value = "Example service")
     @Log
     public class ExampleService {
@@ -60,21 +52,6 @@ public class ApplicationConfig extends Application {
         }
     }
 
-You can also set the `@SwaggerDefinition` part in `apiee.properties` (more about that later)
-
-If you have set up your JAX-RS to `autoscan`, everything should just work. 
-However, if you manually define the JAX-RS classes, you need to add the ApieeService.class:
-
-Example (In the class that extends `javax.ws.rs.core.Application`):
-    
-    @Override
-    public Set<Class<?>> getClasses() {
-        Set<Class<?>> classes = new HashSet<>();
-        classes.add(....);
-        classes.add(com.github.phillipkruger.apiee.ApieeService.class);
-        return classes;
-    }
-
 You can then go to the apiee swagger-ui :
 > http://localhost:8080/your-application-context/your-jaxrs-application-path/apiee/
 
@@ -82,7 +59,17 @@ You can then go to the apiee swagger-ui :
 You can add security using the normal Swagger annotation, or some properties in apiee.properties or a combination of both.
 
 ### Basic Auth example:
-TODO
+
+#### As annotations:
+
+    @SwaggerDefinition (securityDefinition = 
+        @SecurityDefinition(basicAuthDefinitions = @BasicAuthDefinition(key = "basic",description = "foo"))
+
+#### Or in apiee.properties:
+
+    securityBasicAuthKey=basic
+    securityBasicAuthDesc=foo
+
 
 ### API Key example
 TODO
