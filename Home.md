@@ -225,15 +225,16 @@ Other usefull REST endpoints that might help with debugging:
 
 * HTTP GET on http://localhost:8080/apiee-example/api/apiee/generatedOn.json will return the generation details, eg:
 
- `
+```json
 {
   "date": "Fri Apr 20 14:06:00 SAST 2018",
   "formattedDate": "2018/04/20 2:06 PM"
 }
-`
+```
+
 * HTTP GET on http://localhost:8080/apiee-example/api/apiee/cacheMap.json will return the cached documents, eg:
 
-`
+```json
 [
   {
     "hash": 1912183572,
@@ -241,7 +242,7 @@ Other usefull REST endpoints that might help with debugging:
     "url": "http://localhost:8080/apiee-example/api/apiee/swagger.json"
   }
 ]
-`
+```
 
 ## Blog entry
 Also see [this blog](http://www.phillip-kruger.com/2017/06/apiee-easy-way-to-get-swagger-on-java-ee.html) entry
