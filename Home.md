@@ -212,5 +212,36 @@ You can set some headers to create the correct URL in swagger documents and to m
 * x-forwarded-host (if this is set, the `host` part of the URL will be set to this)
 * x-forwarded-proto (if this is set, the `scheme` or `protocol` part of the URL will be set to this)
 
+## Cache
+The generation of the swagger document happens at first request and are cached per url for the lifetime of the running server (Application Scoped)
+
+You can clear the cache in the following ways:
+* Add a query parameter (clearCache=true) to the swagger UI URL, eg. http://localhost:8080/apiee-example/api/apiee/index.html**?clearCache=true**
+* Do a HTTP DELETE on http://localhost:8080/apiee-example/api/apiee/
+
+You can also see the time that the document has been created in the footer of the swagger UI screen.
+
+Other usefull REST endpoints that might help with debugging:
+
+* HTTP GET on http://localhost:8080/apiee-example/api/apiee/generatedOn.json will return the generation details, eg:
+
+ `
+{
+  "date": "Fri Apr 20 14:06:00 SAST 2018",
+  "formattedDate": "2018/04/20 2:06 PM"
+}
+`
+* HTTP GET on http://localhost:8080/apiee-example/api/apiee/cacheMap.json will return the cached documents, eg:
+
+`
+[
+  {
+    "hash": 1912183572,
+    "generatedOn": "Fri Apr 20 14:06:00 SAST 2018",
+    "url": "http://localhost:8080/apiee-example/api/apiee/swagger.json"
+  }
+]
+`
+
 ## Blog entry
 Also see [this blog](http://www.phillip-kruger.com/2017/06/apiee-easy-way-to-get-swagger-on-java-ee.html) entry
