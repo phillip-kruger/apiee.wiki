@@ -216,7 +216,7 @@ You can set some headers to create the correct URL in swagger documents and to m
 The generation of the swagger document happens at first request and are cached per url for the lifetime of the running server (Application Scoped)
 
 You can clear the cache in the following ways:
-* Add a query parameter (clearCache=true) to the swagger UI URL, eg. http://localhost:8080/apiee-example/api/apiee/index.html**?clearCache=true**
+* Add a query parameter (clearCache=true) to the swagger UI URL, eg. http://localhost:8080/apiee-example/api/apiee/index.html?clearCache=true
 * Do a HTTP DELETE on http://localhost:8080/apiee-example/api/apiee/
 
 You can also see the time that the document has been created in the footer of the swagger UI screen.
